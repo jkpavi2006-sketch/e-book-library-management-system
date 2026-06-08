@@ -1,0 +1,114 @@
+/* ===== ENHANCED DARK THEME ===== */
+
+.root {
+    -fx-background-color: #0f0f0f;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Login Container */
+.login-container {
+    -fx-background-color: #1a1a2e;
+    -fx-background-radius: 20;
+    -fx-border-color: #ff6b6b;
+    -fx-border-width: 2;
+    -fx-border-radius: 20;
+}
+
+/* Login Form Styling */
+.login-form {
+    -fx-background-color: #1e1e2e;
+    -fx-background-radius: 15;
+    -fx-border-color: #ffffff20;
+    -fx-border-radius: 15;
+    -fx-padding: 40;
+}
+
+/* Welcome Text */
+.welcome-title {
+    -fx-text-fill: #ff6b6b;
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+}
+
+.welcome-subtitle {
+    -fx-text-fill: #a0a0c0;
+    -fx-font-size: 18px;
+}
+
+/* Form Labels */
+.form-label {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Input Fields */
+.modern-input {
+    -fx-background-color: #2a2a3a;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #ffffff30;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #8888aa;
+}
+
+.modern-input:focused {
+    -fx-border-color: #ff6b6b;
+    -fx-background-color: #2f2f4a;
+}
+
+/* Buttons */
+.gradient-button {
+    -fx-background-color: #ff6b6b;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-padding: 12 30;
+    -fx-cursor: hand;
+}
+
+.gradient-button:hover {
+    -fx-background-color: #ff5252;
+}
+
+.gradient-button:pressed {
+    -fx-background-color: #ff4081;
+}
+
+/* Secondary Button */
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #4ecdc4;
+    -fx-border-color: #4ecdc4;
+    -fx-border-radius: 10;
+    -fx-border-width: 2;
+    -fx-padding: 10 25;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #4ecdc420;
+    -fx-text-fill: #ffffff;
+}
+
+/* Hyperlink Styling */
+.modern-hyperlink {
+    -fx-text-fill: #ff6b6b;
+    -fx-border-color: transparent;
+    -fx-underline: false;
+    -fx-cursor: hand;
+}
+
+.modern-hyperlink:hover {
+    -fx-text-fill: #ff5252;
+    -fx-underline: true;
+}
+
+/* Background Effects */
+.background-pattern {
+    -fx-background-color: #0f0f0f;
+}

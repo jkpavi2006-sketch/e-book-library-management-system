@@ -1,0 +1,14 @@
+com\ebook\controller\BookUploadController.class
+com\ebook\controller\AdminUsersController$1.class
+com\ebook\controller\AdminBooksController$2.class
+com\ebook\controller\AdminBooksController.class
+com\ebook\controller\FavoritesController$1.class
+com\ebook\util\ThemeManager.class
+com\ebook\controller\AdminBooksController$1.class
+com\ebook\controller\FavoritesController.class
+com\ebook\controller\UserProfileController.class
+com\ebook\controller\BooksController$1.class
+com\ebook\util\FileUtils.class
+com\ebook\controller\AdminUsersController.class
+com\ebook\controller\BookFormController.class
+com\ebook\controller\BooksController.class
